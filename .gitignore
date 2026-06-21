@@ -15,6 +15,7 @@ backend/build/
 
 # ChromaDB persisted vector store (large binary files)
 backend/chroma_db/
+backend/db/
 
 # Hugging Face model cache (downloaded automatically)
 backend/app/models/
