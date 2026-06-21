@@ -1,0 +1,46 @@
+# ──────────────────────────────────────────────
+# Self-Healing RAG Pipeline — .gitignore
+# ──────────────────────────────────────────────
+
+# ── Python / Backend ──────────────────────────
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.py[cod]
+backend/.env
+backend/*.egg-info/
+backend/dist/
+backend/build/
+*.pyc
+
+# ChromaDB persisted vector store (large binary files)
+backend/chroma_db/
+
+# Hugging Face model cache (downloaded automatically)
+backend/app/models/
+~/.cache/huggingface/
+
+# ── Node / Frontend ───────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ── Secrets & Keys ────────────────────────────
+.env
+.env.*
+*.secret
+secrets.json
+
+# ── OS & Editor ───────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/settings.json
+.idea/
+
+# ── Logs ──────────────────────────────────────
+*.log
+logs/

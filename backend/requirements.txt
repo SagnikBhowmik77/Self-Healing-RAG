@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+langgraph
+langchain
+langchain-community
+langchain-groq
+chromadb
+pypdf
+sentence-transformers
+duckduckgo-search
+python-dotenv
+websockets
+httpx
+python-multipart
