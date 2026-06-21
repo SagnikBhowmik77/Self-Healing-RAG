@@ -83,8 +83,8 @@
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/self-healing-rag.git
-cd self-healing-rag
+git clone https://github.com/SagnikBhowmik77/Self-Healing-RAG.git
+cd Self-Healing-RAG
 ```
 
 ### 2. Setup the Backend
